@@ -8,7 +8,7 @@
 
 ---
 
-### Connect with Us
+### More
 
 - [Repository](https://github.com/Maxiboy441/PixelPrime)
 - [Issues](https://github.com/Maxiboy441/PixelPrime/issues)
