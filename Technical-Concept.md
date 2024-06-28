@@ -1,4 +1,4 @@
-# Technical Concept: PixelPrime
+# Technical Concept: PixelPrime (State: 28.06.2024)
 
 ## Overview
 The project uses an API to retrieve movies that users can rate and add to their favorites. Users can also add movies to a “watch list” and receive recommendations from our AI server.
