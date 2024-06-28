@@ -12,5 +12,4 @@
 
 - [Repository](https://github.com/Maxiboy441/PixelPrime)
 - [Issues](https://github.com/Maxiboy441/PixelPrime/issues)
-- [Twitter](https://twitter.com/your-twitter-handle)
-- [Email](mailto:your-email@example.com)
+- [Project](https://github.com/users/Maxiboy441/projects/14/views/1)
