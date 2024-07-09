@@ -32,7 +32,7 @@ The project is made in C# MVC
 - MySql container
 
 ### Database Modell
-![Alt text](https://github.com/Maxiboy441/PixelPrime/blob/develop/Documentation/diagramms/erm.png)
+![Alt text](https://github.com/Maxiboy441/PixelPrime/blob/main/Documentation/diagramms/erm.png)
 
 ### External Services/APIs
 - Movie API: 
