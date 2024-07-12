@@ -56,7 +56,6 @@ TODO: Decide if we want to deploy on bare metal or via docker like [this](https:
 - Use of AI features (recommendations with diffrent weighting) api: api.webai.maxih.de
 
 ### Used Packages
-- ASP.NET Core Identity: For handling user authentication and authorization.
 - Entity Framework Core (EF Core): For database interactions and ORM capabilities.
 
 ### Recommendations
