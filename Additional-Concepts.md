@@ -1,8 +1,8 @@
-# [TC] Actor Feature
+## [TC] Actor Feature
 Following feature is supposed to provide information about the actors of a movie.
 
-## DB
-# Actor Table
+### DB
+Actor Table
 
 | Field         | Data Type     | Example Value                                           |
 |---------------|---------------|---------------------------------------------------------|
@@ -18,11 +18,11 @@ Following feature is supposed to provide information about the actors of a movie
 
 
 
-## APIS
+### APIS
 - [Ninja Celeb (10K monthly limit)](https://api-ninjas.com/api/celebrity)
 - [Wikipedia REST(no limit)](https://en.wikipedia.org/api/rest_v1/#/Page%20content/getContent-media-list)
 
-## Logic
+### Logic
 Service:
 1. **Check if actor is in the database (by name)**
     - **If found:**
