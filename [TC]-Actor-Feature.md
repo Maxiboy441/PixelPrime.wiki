@@ -24,6 +24,7 @@ Actor Table
 ### APIS
 - [Ninja Celeb (10K monthly limit)](https://api-ninjas.com/api/celebrity)
 - [Wikipedia REST(no limit)](https://en.wikipedia.org/api/rest_v1/#/Page%20content/getContent-media-list)
+[!] Add Page URL to the Wikipedia api request header 
 
 ### Logic
 Service:
