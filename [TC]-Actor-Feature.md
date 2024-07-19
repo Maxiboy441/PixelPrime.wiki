@@ -1,4 +1,3 @@
-## [TC] Actor Feature
 Following feature is supposed to provide information about the actors of a movie.
 
 ### DB
