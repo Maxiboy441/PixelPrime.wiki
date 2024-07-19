@@ -1,5 +1,9 @@
 Following feature is supposed to provide information about the actors of a movie.
 
+- Made by: Maximilian Huber
+- Reviewed by:
+- Approved by:
+
 ### DB
 Actor Table
 
