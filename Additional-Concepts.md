@@ -13,7 +13,6 @@ Following feature is supposed to provide information about the actors of a movie
 | occupation    | JSON/ARRAY    | ["actor", "film_producer", "record_producer", "television_producer", "rapper", "screenwriter"] |
 | height        | DECIMAL       | 1.88                                                    |
 | birthday      | DATE          | 1968-09-25                                              |
-| age           | INT           | 55                                                      |
 | is_alive      | BOOLEAN       | true                                                    |
 | image_link    | VARCHAR       | https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/TechCrunch_Disrupt_2019_%2848834434641%29_%28cropped%29.jpg/640px-TechCrunch_Disrupt_2019_%2848834434641%29_%28cropped%29.jpg                                                    |
 
