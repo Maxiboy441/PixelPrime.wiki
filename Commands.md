@@ -118,4 +118,4 @@ else
   echo "Docker build directory $DOCKER_BUILD_DIR does not exist. Exiting."
   exit 1
 fi
-echo "New version was released"
+echo "Version $NEWEST_RELEASE_BRANCH released successfully"
