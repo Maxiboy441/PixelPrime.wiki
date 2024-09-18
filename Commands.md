@@ -61,7 +61,7 @@ dotnet ef database update
 dotnet ef database drop
 `
 
-### Bash Script for Automated Deployment
+### Bash Script for Automated Deployment (without migrate!!!)
 
 ```bash
 #!/bin/bash
