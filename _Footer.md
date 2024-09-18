@@ -7,6 +7,6 @@
   </p>
   <p>
     <a href="https://twitter.com/your-twitter-handle"><img src="https://img.shields.io/twitter/follow/your-twitter-handle?style=social" alt="Twitter"></a>
-    <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Contact-blue?style=flat-square&logo=gmail"></a>
+    <a href="mailto:maxiboy44yt@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-blue?style=flat-square&logo=gmail"></a>
   </p>
 </div>
