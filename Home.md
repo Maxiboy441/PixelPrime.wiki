@@ -1,11 +1,11 @@
 # PixelPrime
 ## Maintainers
 
-- [Maximilian Huber (Project Management)](https://github.com/maxiboy441)
-- [Rui Felipe Pedrosso Ramos](https://github.com/feliperamoss)
+- [Maximilian Huber (Project Management + Development)](https://github.com/maxiboy441)
+- [Rui Felipe Pedrosso Ramos (Development)](https://github.com/feliperamoss)
 - [Amir Hassan](https://github.com/AmirHassanMojahed)
-- [Marius Wenzel](https://github.com/Mariuswenzelits)
-- [Mehrulloh Boboev](https://github.com/mehrb98)
+- [Marius Wenzel (Development)](https://github.com/Mariuswenzelits)
+- [Mehrulloh Boboev (Development)](https://github.com/mehrb98)
 ## Overview
 The project uses an API to retrieve movies that users can rate and add to their favorites. Users can also add movies to a “watch list” and receive recommendations from our AI server.
 
